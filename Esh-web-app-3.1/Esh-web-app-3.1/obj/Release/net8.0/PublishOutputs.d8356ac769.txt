@@ -1,0 +1,7 @@
+F:\SED_DT3\Esh-web-app-3.1\Esh-web-app-3.1\obj\Release\net8.0\PubTmp\Out\Esh-web-app-3.1.exe
+F:\SED_DT3\Esh-web-app-3.1\Esh-web-app-3.1\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+F:\SED_DT3\Esh-web-app-3.1\Esh-web-app-3.1\obj\Release\net8.0\PubTmp\Out\appsettings.json
+F:\SED_DT3\Esh-web-app-3.1\Esh-web-app-3.1\obj\Release\net8.0\PubTmp\Out\Esh-web-app-3.1.dll
+F:\SED_DT3\Esh-web-app-3.1\Esh-web-app-3.1\obj\Release\net8.0\PubTmp\Out\Esh-web-app-3.1.deps.json
+F:\SED_DT3\Esh-web-app-3.1\Esh-web-app-3.1\obj\Release\net8.0\PubTmp\Out\Esh-web-app-3.1.runtimeconfig.json
+F:\SED_DT3\Esh-web-app-3.1\Esh-web-app-3.1\obj\Release\net8.0\PubTmp\Out\Esh-web-app-3.1.pdb
