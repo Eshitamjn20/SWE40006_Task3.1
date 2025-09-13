@@ -12,7 +12,8 @@ This task formed the foundation for later deployment exercises (Currency Convert
 Before starting the project, the environment was configured with the following tools:  
 
 - **Visual Studio 2022 Community Edition**  
-  - Installed with the **ASP.NET and Web Development** workload.  
+  - Installed with the **ASP.NET and Web Development** workload.
+  - Build Tools : **Azure Development Build Tools** and **Web Deployment Build Tools**
   - Runtime: **.NET 8.0 (LTS)**.  
   - Features enabled: IIS Express for local testing.  
 
